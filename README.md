@@ -16,6 +16,7 @@ dockerBuildAndPush()
 | `docker_build(imageName:, imageTag:, dockerfile:, context:, buildArgs:)` | Build and tag an image (also tags `latest`); optional non-secret build args |
 | `docker_push(imageName:, imageTag:, credentials:)` | Log in with a username/password credential and push |
 | `gradle_build(dir:, tasks:, args:, junit:, archive:)` | Run the Gradle wrapper and publish JUnit results |
+| `maven_build(dir:, goals:, args:, env:, junit:, archive:)` | Run the Maven wrapper (default `verify`) and publish surefire and failsafe JUnit results |
 | `node_ci(dir:, install:, scripts:, junit:, archive:)` | `npm ci` then npm scripts (lint, test, build) with `CI=true`; publishes JUnit and archives outputs |
 | `flutter_ci(dir:, builds:, dartDefines:, analyze:, test:, archive:)` | `flutter analyze` / `test` / `build` for web, apk, appbundle, ios |
 | `trivy_scan(...)` | `trivy fs .` (report only) |
